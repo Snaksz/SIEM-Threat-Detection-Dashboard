@@ -1,0 +1,154 @@
+Jun 26 03:31:16 web01 sshd[5333]: Invalid user deploy from 198.51.183.217 port 41423
+Jun 26 03:31:17 web01 sshd[5333]: Failed password for invalid user deploy from 198.51.183.217 port 55054 ssh2
+Jun 26 08:20:21 web01 sshd[7572]: Invalid user deploy from 198.51.16.207 port 48773
+Jun 26 08:20:22 web01 sshd[7572]: Failed password for invalid user deploy from 198.51.16.207 port 42168 ssh2
+Jun 26 09:47:17 web01 sshd[5012]: Accepted password for alice from 10.0.0.15 port 43358 ssh2
+Jun 26 10:32:10 web01 sshd[2654]: Invalid user git from 198.51.40.219 port 52455
+Jun 26 10:32:11 web01 sshd[2654]: Failed password for invalid user git from 198.51.40.219 port 49108 ssh2
+Jun 26 15:02:01 web01 sshd[2535]: Accepted password for carol from 10.0.0.31 port 56559 ssh2
+Jun 26 15:21:17 web01 sshd[3547]: Accepted password for erin from 10.0.0.58 port 51029 ssh2
+Jun 26 16:10:17 web01 sudo[3548]:   erin : TTY=pts/0 ; PWD=/home/erin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Jun 26 16:30:29 web01 sshd[6820]: Invalid user deploy from 198.51.186.42 port 46865
+Jun 26 16:30:30 web01 sshd[6820]: Failed password for invalid user deploy from 198.51.186.42 port 48748 ssh2
+Jun 26 16:49:49 web01 sshd[4598]: Invalid user administrator from 198.51.194.70 port 50626
+Jun 26 16:49:50 web01 sshd[4598]: Failed password for invalid user administrator from 198.51.194.70 port 41832 ssh2
+Jun 26 17:26:14 web01 sshd[8359]: Accepted password for dave from 10.0.0.44 port 40212 ssh2
+Jun 26 19:31:24 web01 sshd[2291]: Invalid user www-data from 198.51.63.250 port 58089
+Jun 26 19:31:25 web01 sshd[2291]: Failed password for invalid user www-data from 198.51.63.250 port 49606 ssh2
+Jun 26 22:53:17 web01 sshd[2139]: Invalid user git from 198.51.185.148 port 41501
+Jun 26 22:53:18 web01 sshd[2139]: Failed password for invalid user git from 198.51.185.148 port 47467 ssh2
+Jun 26 23:35:39 web01 sshd[9751]: Invalid user postgres from 198.51.36.156 port 48021
+Jun 26 23:35:40 web01 sshd[9751]: Failed password for invalid user postgres from 198.51.36.156 port 45354 ssh2
+Jun 27 04:03:41 web01 sshd[8433]: Invalid user postgres from 198.51.150.112 port 40106
+Jun 27 04:03:42 web01 sshd[8433]: Failed password for invalid user postgres from 198.51.150.112 port 48630 ssh2
+Jun 27 07:14:31 web01 sshd[9837]: Invalid user postgres from 198.51.78.96 port 57378
+Jun 27 07:14:32 web01 sshd[9837]: Failed password for invalid user postgres from 198.51.78.96 port 40018 ssh2
+Jun 27 08:43:05 web01 sshd[2403]: Invalid user test from 198.51.29.62 port 55924
+Jun 27 08:43:06 web01 sshd[2403]: Failed password for invalid user test from 198.51.29.62 port 42267 ssh2
+Jun 27 14:13:41 web01 sshd[9179]: Accepted password for alice from 10.0.0.15 port 55035 ssh2
+Jun 27 14:31:41 web01 sudo[9180]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Jun 27 15:38:04 web01 sshd[7304]: Accepted password for erin from 10.0.0.58 port 55337 ssh2
+Jun 27 16:05:48 web01 sshd[1771]: Accepted password for dave from 10.0.0.44 port 45008 ssh2
+Jun 27 17:34:16 web01 sshd[8019]: Accepted password for bob from 10.0.0.22 port 53087 ssh2
+Jun 27 18:13:32 web01 sshd[5889]: Invalid user test from 198.51.91.130 port 56635
+Jun 27 18:13:33 web01 sshd[5889]: Failed password for invalid user test from 198.51.91.130 port 59954 ssh2
+Jun 27 19:23:42 web01 sshd[3705]: Invalid user support from 198.51.64.33 port 48685
+Jun 27 19:23:43 web01 sshd[3705]: Failed password for invalid user support from 198.51.64.33 port 57290 ssh2
+Jun 27 20:08:32 web01 sshd[9797]: Invalid user test from 198.51.5.175 port 48743
+Jun 27 20:08:33 web01 sshd[9797]: Failed password for invalid user test from 198.51.5.175 port 51146 ssh2
+Jun 27 21:48:24 web01 sshd[2832]: Invalid user oracle from 198.51.165.126 port 51894
+Jun 27 21:48:25 web01 sshd[2832]: Failed password for invalid user oracle from 198.51.165.126 port 50076 ssh2
+Jun 27 22:05:07 web01 sshd[9835]: Invalid user git from 198.51.216.247 port 46591
+Jun 27 22:05:08 web01 sshd[9835]: Failed password for invalid user git from 198.51.216.247 port 50214 ssh2
+Jun 28 00:04:42 web01 sshd[5673]: Invalid user support from 198.51.199.68 port 53861
+Jun 28 00:04:43 web01 sshd[5673]: Failed password for invalid user support from 198.51.199.68 port 58211 ssh2
+Jun 28 01:50:30 web01 sshd[4872]: Invalid user test from 198.51.7.249 port 45449
+Jun 28 01:50:31 web01 sshd[4872]: Failed password for invalid user test from 198.51.7.249 port 53317 ssh2
+Jun 28 03:31:44 web01 sshd[7735]: Invalid user www-data from 198.51.220.91 port 55303
+Jun 28 03:31:45 web01 sshd[7735]: Failed password for invalid user www-data from 198.51.220.91 port 41775 ssh2
+Jun 28 06:58:32 web01 sshd[3296]: Invalid user support from 198.51.97.138 port 53824
+Jun 28 06:58:33 web01 sshd[3296]: Failed password for invalid user support from 198.51.97.138 port 46012 ssh2
+Jun 28 10:08:29 web01 sshd[8260]: Invalid user test from 198.51.236.64 port 58033
+Jun 28 10:08:30 web01 sshd[8260]: Failed password for invalid user test from 198.51.236.64 port 43208 ssh2
+Jun 28 12:17:42 web01 sshd[8953]: Accepted password for dave from 10.0.0.44 port 44335 ssh2
+Jun 28 14:28:57 web01 sshd[9479]: Accepted password for alice from 10.0.0.15 port 48123 ssh2
+Jun 28 15:12:57 web01 sudo[9480]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Jun 28 17:14:31 web01 sshd[4608]: Failed password for bob from 10.0.0.22 port 47501 ssh2
+Jun 28 17:14:37 web01 sshd[4608]: Accepted password for bob from 10.0.0.22 port 42208 ssh2
+Jun 28 17:40:53 web01 sshd[1960]: Invalid user www-data from 198.51.246.55 port 45394
+Jun 28 17:40:54 web01 sshd[1960]: Failed password for invalid user www-data from 198.51.246.55 port 52418 ssh2
+Jun 28 20:58:45 web01 sshd[7669]: Invalid user support from 198.51.242.63 port 46239
+Jun 28 20:58:46 web01 sshd[7669]: Failed password for invalid user support from 198.51.242.63 port 43090 ssh2
+Jun 28 23:47:29 web01 sshd[6559]: Invalid user www-data from 198.51.50.16 port 43580
+Jun 28 23:47:30 web01 sshd[6559]: Failed password for invalid user www-data from 198.51.50.16 port 48147 ssh2
+Jun 29 03:02:10 web01 sshd[5543]: Failed password for invalid user administrator from 203.0.113.7 port 42538 ssh2
+Jun 29 03:02:17 web01 sshd[5543]: Failed password for invalid user administrator from 203.0.113.7 port 47683 ssh2
+Jun 29 03:02:24 web01 sshd[5543]: Failed password for invalid user support from 203.0.113.7 port 50476 ssh2
+Jun 29 03:02:35 web01 sshd[5543]: Failed password for invalid user support from 203.0.113.7 port 42640 ssh2
+Jun 29 03:02:40 web01 sshd[5543]: Failed password for invalid user deploy from 203.0.113.7 port 47577 ssh2
+Jun 29 03:02:49 web01 sshd[5543]: Failed password for invalid user test from 203.0.113.7 port 45007 ssh2
+Jun 29 03:02:55 web01 sshd[5543]: Failed password for invalid user test from 203.0.113.7 port 42104 ssh2
+Jun 29 03:03:04 web01 sshd[5543]: Failed password for invalid user test from 203.0.113.7 port 53356 ssh2
+Jun 29 03:03:12 web01 sshd[5543]: Failed password for invalid user postgres from 203.0.113.7 port 55267 ssh2
+Jun 29 03:03:21 web01 sshd[5543]: Failed password for invalid user postgres from 203.0.113.7 port 42040 ssh2
+Jun 29 03:03:27 web01 sshd[5543]: Failed password for invalid user postgres from 203.0.113.7 port 53767 ssh2
+Jun 29 03:03:36 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 40640 ssh2
+Jun 29 03:03:48 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 52464 ssh2
+Jun 29 03:03:58 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 40193 ssh2
+Jun 29 03:04:06 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 52779 ssh2
+Jun 29 03:04:15 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 57636 ssh2
+Jun 29 03:04:26 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 47226 ssh2
+Jun 29 03:04:36 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 47190 ssh2
+Jun 29 03:04:43 web01 sshd[5543]: Failed password for admin from 203.0.113.7 port 54281 ssh2
+Jun 29 03:04:53 web01 sshd[5543]: Accepted password for admin from 203.0.113.7 port 40951 ssh2
+Jun 29 03:05:23 web01 sudo[7371]:    admin : command not allowed ;  TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/sbin/visudo
+Jun 29 03:05:43 web01 sudo[7371]:    admin : command not allowed ;  TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/su -
+Jun 29 03:06:14 web01 sudo[7371]:    admin : command not allowed ;  TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/passwd root
+Jun 29 03:06:45 web01 sudo[7371]:    admin : command not allowed ;  TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/sbin/useradd backdoor
+Jun 29 03:07:20 web01 sudo[7371]:    admin : command not allowed ;  TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Jun 29 03:53:49 web01 sshd[4450]: Invalid user ubuntu from 198.51.79.70 port 51235
+Jun 29 03:53:50 web01 sshd[4450]: Failed password for invalid user ubuntu from 198.51.79.70 port 46671 ssh2
+Jun 29 04:45:54 web01 sshd[2188]: Invalid user deploy from 198.51.153.118 port 40305
+Jun 29 04:45:55 web01 sshd[2188]: Failed password for invalid user deploy from 198.51.153.118 port 55017 ssh2
+Jun 29 04:49:21 web01 sshd[5002]: Invalid user test from 198.51.178.226 port 52108
+Jun 29 04:49:22 web01 sshd[5002]: Failed password for invalid user test from 198.51.178.226 port 49338 ssh2
+Jun 29 05:44:36 web01 sshd[5956]: Invalid user administrator from 198.51.224.214 port 57332
+Jun 29 05:44:37 web01 sshd[5956]: Failed password for invalid user administrator from 198.51.224.214 port 40256 ssh2
+Jun 29 09:29:39 web01 sshd[4910]: Invalid user deploy from 198.51.104.172 port 48703
+Jun 29 09:29:40 web01 sshd[4910]: Failed password for invalid user deploy from 198.51.104.172 port 52969 ssh2
+Jun 29 09:39:05 web01 sshd[7868]: Accepted password for erin from 10.0.0.58 port 58521 ssh2
+Jun 29 11:04:38 web01 sshd[2113]: Accepted password for carol from 10.0.0.31 port 47707 ssh2
+Jun 29 14:03:03 web01 sshd[8811]: Accepted password for bob from 10.0.0.22 port 57403 ssh2
+Jun 29 15:09:03 web01 sudo[8812]:   bob : TTY=pts/0 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Jun 29 16:09:12 web01 sshd[5861]: Accepted password for alice from 10.0.0.15 port 41916 ssh2
+Jun 29 20:11:32 web01 sshd[3200]: Invalid user test from 198.51.153.239 port 48666
+Jun 29 20:11:33 web01 sshd[3200]: Failed password for invalid user test from 198.51.153.239 port 43782 ssh2
+Jun 29 22:36:56 web01 sshd[4492]: Invalid user administrator from 198.51.51.19 port 56576
+Jun 29 22:36:57 web01 sshd[4492]: Failed password for invalid user administrator from 198.51.51.19 port 48690 ssh2
+Jun 29 23:05:30 web01 sshd[5114]: Invalid user support from 198.51.135.130 port 41664
+Jun 29 23:05:31 web01 sshd[5114]: Failed password for invalid user support from 198.51.135.130 port 43024 ssh2
+Jun 30 00:03:41 web01 sshd[2146]: Invalid user www-data from 198.51.100.94 port 50819
+Jun 30 00:03:42 web01 sshd[2146]: Failed password for invalid user www-data from 198.51.100.94 port 50286 ssh2
+Jun 30 02:17:00 web01 sshd[3704]: Accepted password for carol from 10.0.0.31 port 55315 ssh2
+Jun 30 11:27:08 web01 sshd[1685]: Accepted password for carol from 10.0.0.31 port 41307 ssh2
+Jun 30 12:05:40 web01 sshd[5371]: Invalid user git from 198.51.210.206 port 45216
+Jun 30 12:05:41 web01 sshd[5371]: Failed password for invalid user git from 198.51.210.206 port 43542 ssh2
+Jun 30 12:42:06 web01 sshd[6794]: Accepted password for dave from 10.0.0.44 port 53316 ssh2
+Jun 30 12:43:50 web01 sshd[4652]: Invalid user git from 198.51.156.211 port 40775
+Jun 30 12:43:51 web01 sshd[4652]: Failed password for invalid user git from 198.51.156.211 port 46328 ssh2
+Jun 30 12:55:10 web01 sshd[3900]: Accepted password for erin from 10.0.0.58 port 40812 ssh2
+Jun 30 13:02:00 web01 sshd[6464]: Accepted password for alice from 10.0.0.15 port 48583 ssh2
+Jun 30 13:55:40 web01 sshd[4644]: Invalid user support from 198.51.19.220 port 46539
+Jun 30 13:55:41 web01 sshd[4644]: Failed password for invalid user support from 198.51.19.220 port 55083 ssh2
+Jun 30 13:59:00 web01 sudo[6465]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Jun 30 14:30:27 web01 sshd[5573]: Invalid user test from 198.51.168.72 port 51506
+Jun 30 14:30:28 web01 sshd[5573]: Failed password for invalid user test from 198.51.168.72 port 56692 ssh2
+Jun 30 14:33:06 web01 sshd[2889]: Invalid user oracle from 198.51.169.241 port 48559
+Jun 30 14:33:07 web01 sshd[2889]: Failed password for invalid user oracle from 198.51.169.241 port 45851 ssh2
+Jun 30 14:54:10 web01 sudo[3901]:   erin : TTY=pts/0 ; PWD=/home/erin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Jun 30 15:34:51 web01 sshd[2832]: Failed password for bob from 10.0.0.22 port 57877 ssh2
+Jun 30 15:35:00 web01 sshd[2832]: Accepted password for bob from 10.0.0.22 port 41180 ssh2
+Jun 30 15:53:19 web01 sshd[5173]: Invalid user git from 198.51.59.99 port 41454
+Jun 30 15:53:20 web01 sshd[5173]: Failed password for invalid user git from 198.51.59.99 port 54288 ssh2
+Jun 30 21:08:19 web01 sshd[8119]: Invalid user test from 198.51.135.10 port 51327
+Jun 30 21:08:20 web01 sshd[8119]: Failed password for invalid user test from 198.51.135.10 port 50278 ssh2
+Jul  1 03:52:50 web01 sshd[9486]: Invalid user postgres from 198.51.217.57 port 55222
+Jul  1 03:52:51 web01 sshd[9486]: Failed password for invalid user postgres from 198.51.217.57 port 41645 ssh2
+Jul  1 06:10:41 web01 sshd[6491]: Invalid user administrator from 198.51.43.73 port 43060
+Jul  1 06:10:42 web01 sshd[6491]: Failed password for invalid user administrator from 198.51.43.73 port 47696 ssh2
+Jul  1 07:04:45 web01 sshd[4997]: Invalid user www-data from 198.51.196.127 port 44835
+Jul  1 07:04:46 web01 sshd[4997]: Failed password for invalid user www-data from 198.51.196.127 port 40181 ssh2
+Jul  1 08:54:52 web01 sshd[8461]: Invalid user test from 198.51.243.157 port 53580
+Jul  1 08:54:53 web01 sshd[8461]: Failed password for invalid user test from 198.51.243.157 port 58863 ssh2
+Jul  1 10:46:57 web01 sshd[5920]: Accepted password for alice from 10.0.0.15 port 53382 ssh2
+Jul  1 11:18:07 web01 sshd[3414]: Invalid user git from 198.51.115.207 port 40800
+Jul  1 11:18:08 web01 sshd[3414]: Failed password for invalid user git from 198.51.115.207 port 41514 ssh2
+Jul  1 13:25:35 web01 sshd[1006]: Accepted password for dave from 10.0.0.44 port 46887 ssh2
+Jul  1 14:29:28 web01 sshd[8244]: Accepted password for erin from 10.0.0.58 port 56750 ssh2
+Jul  1 16:14:06 web01 sshd[8373]: Invalid user support from 198.51.81.191 port 48493
+Jul  1 16:14:07 web01 sshd[8373]: Failed password for invalid user support from 198.51.81.191 port 48101 ssh2
+Jul  1 17:08:12 web01 sshd[7888]: Accepted password for bob from 10.0.0.22 port 52423 ssh2
+Jul  1 19:20:16 web01 sshd[9270]: Invalid user support from 198.51.162.244 port 53983
+Jul  1 19:20:17 web01 sshd[9270]: Failed password for invalid user support from 198.51.162.244 port 57952 ssh2
+Jul  1 20:17:40 web01 sshd[8478]: Invalid user test from 198.51.127.235 port 44369
+Jul  1 20:17:41 web01 sshd[8478]: Failed password for invalid user test from 198.51.127.235 port 55225 ssh2
